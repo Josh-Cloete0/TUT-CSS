@@ -1,0 +1,12 @@
+body{
+    background: #532121;
+    font-family: 'Franklin Gothic Medium';
+    color: whitesmoke;
+
+}
+
+h1,h2,h3,h4,h5,h6{
+    font-weight: bolder;
+    color: antiquewhite;
+    font-family: sans-serif
+}
